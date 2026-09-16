@@ -73,7 +73,7 @@ export const ReportPreview: React.FC<{ data: ReportData }> = ({ data }) => {
             <p><strong>Edad:</strong> {data.patient.age || '---'} años</p>
           </div>
           <div className="space-y-1 text-right">
-            <p><strong>Fecha:</strong> {data.date}</p>
+            <p><strong>Fecha:</strong> {new Date().toLocaleDateString('es-ES', { day: '2-digit', month: 'long', year: 'numeric' })}</p>
             <p><strong>Médico:</strong> {data.clinic.doctor}</p>
           </div>
         </section>
